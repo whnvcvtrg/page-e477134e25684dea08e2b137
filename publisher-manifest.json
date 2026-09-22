@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "00897ba1a3088168b2e3f96e",
+  "owner": "whnvcvtrg",
+  "repo": "page-e477134e25684dea08e2b137",
+  "title": "Rhodes",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e477134e25684dea08e2b137",
+      "a": "Rhodes",
+      "b": "机场官网线路发布页",
+      "entity": "Rhodes",
+      "brand": "Rhodes",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "8a356e9f43087ef6964cdcb07701c1c9171a3ef26fe3ab07f6d733146cef4abd",
+      "content": {
+        "primary_entity": "Rhodes",
+        "keyword1": "Rhodes",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，Rhodes 提供基础版、旗舰版与团队版三档订阅，流量从每月 100GB 到 1000GB，支持 3 至 20 台设备同时在线。旗舰版包含 IPLC 专线游戏加速优化与 7x24 优先工单支持，团队版则提供 VIP 专属高带宽节点与专属客户经理服务。选择时先确认常用设备数量，再按月流量需求匹配套餐，最后按客户端文档导入订阅即可开始使用。",
+          "AI_HERO_SUBTITLE": "Rhodes 海外加速多档订阅",
+          "AI_HERO_INTRO": "Rhodes 是面向海外网络加速的订阅服务，提供基础版、旗舰版与团队版三档套餐。基础版适合个人日常使用，旗舰版为多设备与游戏场景优化，团队版满足高流量与多终端需求。按设备数量与月流量选择对应版本，完成订阅后依客户端文档配置即可。",
+          "AI_VISUAL_TITLE": "Rhodes 订阅选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "月度流量 100GB 至 1000GB",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 专线加速优化",
+          "AI_FEATURES_TITLE": "Rhodes 套餐与使用要点",
+          "AI_FEATURES_INTRO": "从设备数量、月度流量与订阅周期三个维度快速匹配合适套餐。",
+          "AI_FEATURE_TITLE_1": "按设备数量选版本",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，先统计常用设备再选。",
+          "AI_FEATURE_TITLE_2": "按流量需求定档位",
+          "AI_FEATURE_TEXT_2": "每月 100GB 适合轻度浏览，300GB 兼顾流媒体与游戏，1000GB 适合多人大流量。",
+          "AI_FEATURE_TITLE_3": "按订阅周期算成本",
+          "AI_FEATURE_TEXT_3": "基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，长期使用可按年付。",
+          "AI_CLIENTS_TITLE": "客户端配置参考",
+          "AI_CLIENTS_INTRO": "根据设备类型选择对应客户端，并参照其订阅导入文档完成配置。",
+          "AI_PLANS_TITLE": "Rhodes 套餐对比",
+          "AI_PLANS_INTRO": "基础版月付 ¥15，旗舰版月付 ¥35，团队版月付 ¥85；年付分别约 ¥150、¥350、¥850。旗舰版在流媒体解锁与游戏加速上更充分，团队版提供 VIP 高带宽节点与定制路由。",
+          "AI_GUIDE_TITLE": "Rhodes 使用三步",
+          "AI_GUIDE_INTRO": "按顺序完成套餐选择、适配确认与订阅配置即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量，在基础版、旗舰版、团队版中选定一个版本。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端是否符合套餐说明中的平台与并发设备要求。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "在所选客户端中依文档导入订阅信息，完成后即可连接使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Rhodes 三档套餐主要差别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备并含 IPLC 专线优化；团队版每月 1000GB、20 台设备并支持定制路由与专属客户经理。",
+          "AI_FAQ_QUESTION_2": "一个账号能同时连接几台设备？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线。超出并发数时部分设备可能无法连接，建议按实际设备数量选择套餐。",
+          "AI_FAQ_QUESTION_3": "年付和月付怎么选更合适？",
+          "AI_FAQ_ANSWER_3": "基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850，长期使用年付更经济；若只需短期体验，可先按月付订阅，后续再调整。",
+          "AI_FAQ_QUESTION_4": "订阅信息如何导入客户端？",
+          "AI_FAQ_ANSWER_4": "完成订阅后在所选客户端中按对应文档导入订阅链接或配置信息。不同系统客户端操作方式略有差异，请以所用客户端文档为准。",
+          "AI_FAQ_QUESTION_5": "旗舰版的 IPLC 专线适合哪些场景？",
+          "AI_FAQ_ANSWER_5": "IPLC 专线针对游戏加速与低延迟场景优化，适合对延迟敏感的用户。若主要用途是流媒体与网页浏览，基础版通常已能满足需求。",
+          "AI_CLOSING_TITLE": "选对版本轻松加速",
+          "AI_CLOSING_TEXT": "按设备数量与流量需求选定 Rhodes 套餐，完成订阅后依客户端文档配置即可使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "jjbjz.cn",
+    "host": "jjbjz.cn"
+  },
+  "file_hashes": {
+    "index.html": "16afaa2966c2fa47f2ab3d51610bb3f4445dfffacb0a18d483f176bcc93bde9f",
+    "sitemap.xml": "292dd59b0b17855b5e908c97b0470e0de4d606b61e42670302a69a5f132ddbfc",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "669aa3c5889ae5e9cce85018aed6aea21a0053d09bd786a6a3195f15f3e459d3",
+    "robots.txt": "d5e444c444805f1d16ebd1bce908d9003f641567da50b34cdf5db90fe10c6f97",
+    "86c286b3d1cd5be18300574017b6f329.txt": "f332f91cae3f3ccfd08d7659c0a15faf7089448e4590343f6c31c5e219fde27a"
+  },
+  "revision": "a9e360d6072eaa2d7bf1a93ccfc2bfd95af9b6baf1df442c1d6158f80f87d4f6"
+}
